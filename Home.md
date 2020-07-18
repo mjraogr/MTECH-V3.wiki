@@ -1,3 +1,4 @@
+![M01](http://www.mtechdrums.com.br/wp-content/uploads/2020/06/blur-Copia.png)
 Código baseado no Hello Drum oficial para ser usado no projeto M-TECH.
 
 O M-TECH é um projeto de um módulo controlador de bateria eletrônica baseado no Arduino Mega e Nano, que possui 16 entradas analógicas 4 Digitiais com Choke.
@@ -24,4 +25,3 @@ O objetivo 2 foi criar o NANODRUM para uso plug in play diretamente na Interface
 //           ( 6 )adding I2C protocol 
 //////////////////////////////////////////   INITIAL VALUE   ////////////////////////////////////////////
 
-![](http://www.mtechdrums.com.br/wp-content/uploads/2020/02/WhatsApp-Video-2020-02-12-at-4.37.17-PM.mp4)
