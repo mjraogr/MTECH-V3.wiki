@@ -23,3 +23,5 @@ O objetivo 2 foi criar o NANODRUM para uso plug in play diretamente na Interface
 //           ( 5 )adding LED HIT sensor
 //           ( 6 )adding I2C protocol 
 //////////////////////////////////////////   INITIAL VALUE   ////////////////////////////////////////////
+
+![](http://www.mtechdrums.com.br/wp-content/uploads/2020/02/WhatsApp-Video-2020-02-12-at-4.37.17-PM.mp4)
